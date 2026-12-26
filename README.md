@@ -1,10 +1,21 @@
-# Form Validation & Software Testing
+# Form Doğrulama ve Yazılım Testi
 
-A responsive, client-side registration form that demonstrates input validation alongside a structured manual testing approach. The project focuses on clear validation feedback, accessible form controls, and testable business rules.
+**JavaScript ile kayıt formu doğrulaması, alan bazlı hata mesajları ve elle uygulanabilen sınır değeri testleri.**
 
-> **Kısa Türkçe özet:** Kullanıcı girdilerini doğrulayan, hata mesajlarını anlaşılır biçimde gösteren ve yazılım test teknikleriyle incelenmiş web formu demonstrasyonu.
+Bir tarih biçim olarak doğru görünse de takvimde karşılığı olmayabilir. Form, bu durumu ve diğer hatalı girişleri ilgili alanın yanında gösterir.
 
-![Validation states](assets/screenshots/form-validation-states.png)
+![Formdaki doğrulama durumları](assets/screenshots/form-validation-states.png)
+
+## Örnek kullanım
+
+29/02/2024 ve 29/02/2023 tarihlerini karşılaştırın. Ardından telefon alanına dokuz ve on basamak girin. Her denemede yalnız bir değeri değiştirerek hangi kuralın devreye girdiğini görebilirsiniz.
+
+## Çalıştırma
+
+Tarayıcıda `index.html` dosyasını açın. JavaScript tarayıcıda çalışır. Denemeler için örnek bilgiler kullanın.
+
+<details>
+<summary>Teknik ayrıntılar ve kurulum notları</summary>
 
 ## Highlights
 
@@ -40,3 +51,5 @@ No build tool or server is required.
 ## Tech
 
 HTML5, CSS3, vanilla JavaScript
+
+</details>
